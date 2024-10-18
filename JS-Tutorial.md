@@ -28,11 +28,11 @@ In 1995, JavaScript was developed by [Brendan Eich](https://en.wikipedia.org/wik
 Netscape decided to rebrand LiveScript to JavaScript to capitalize on the popularity of Java. The decision was made shortly before the release of Netscape Navigator 2 web browser, leading to the introduction of JavaScript version 1.0.
 
 Netscape launched JavaScript 1.1 in Netscape Navigator 3. In the meantime, Microsoft introduced its web browser called [Internet Explorer](https://en.wikipedia.org/wiki/Internet_Explorer) 3 (IE 3) as a competitor to Netscape. However, IE featured its own JavaScript implementation called [JScript](https://en.wikipedia.org/wiki/JScript). Microsoft used the name JScript to avoid potential licensing conflicts with Netscape.
-<video width="320" height="240" controls>
-  <source src="[video.mov](https://www.youtube.com/embed/PkZNo7MFNFg)" type="video/mp4">
-</video>
-
-
 
 [![JavaScript Tutorial](https://i.ytimg.com/vi/Ihy0QziLDf0/maxresdefault.jpg)](https://youtu.be/PkZNo7MFNFg?t=3)
+
+## Difference between TypeScript and JavaScript
+
+| Feature | TypeScript | JavaScript
+--- | --- | --- |
 
