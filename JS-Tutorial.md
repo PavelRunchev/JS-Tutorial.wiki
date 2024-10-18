@@ -30,7 +30,7 @@ Netscape launched JavaScript 1.1 in Netscape Navigator 3. In the meantime, Micro
   <source src="[video.mov](https://www.youtube.com/embed/PkZNo7MFNFg)" type="video/mp4">
 </video>
 
-[![JS tutorial](https://markdown-videos-api.jorgenkh.no/youtube/{PkZNo7MFNFg})](https://youtube.com/embed/{PkZNo7MFNFg})
+[![JS tutorial](https://markdown-videos-api.jorgenkh.no/youtube/{PkZNo7MFNFg})](https://youtu.be/PkZNo7MFNFg?t=3)
 
 
 `<iframe width="688" height="387" src="https://www.youtube.com/embed/PkZNo7MFNFg" title="Learn JavaScript - Full Course for Beginners" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>`
