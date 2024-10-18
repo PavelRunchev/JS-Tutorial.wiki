@@ -35,4 +35,7 @@ Netscape launched JavaScript 1.1 in Netscape Navigator 3. In the meantime, Micro
 
 | Feature | TypeScript | JavaScript
 --- | --- | --- |
+| Typing | Provides static typing | Dynamically typed
+| Tooling | Comes with IDEs and code editors | Limited build-in tooling
+
 
