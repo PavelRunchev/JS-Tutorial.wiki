@@ -36,5 +36,5 @@ Netscape launched JavaScript 1.1 in Netscape Navigator 3. In the meantime, Micro
 
 
 
-[![alt text](https://img.youtube.com/vi/<insert-youtube-video-id-PkZNo7MFNFg>/hqdefault.jpg)](https://youtu.be/PkZNo7MFNFg?t=3)
+[![alt text](https://img.youtube.com/vi/<PkZNo7MFNFg>/hqdefault.jpg)](https://youtu.be/PkZNo7MFNFg?t=3)
 
