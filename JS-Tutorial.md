@@ -17,3 +17,5 @@ Initially, JavaScript engines were implemented as interpreters. However, modern 
 When JavaScript is used on a web page, it is executed in web browsers, serving as a client-side language.
 
 JavaScript can run on both web browsers and servers. A popular JavaScript server-side environment is [Node.js](https://www.javascripttutorial.net/nodejs-tutorial/). Unlike client-side JavaScript, server-side JavaScript executes on the server and allows you to access databases, file systems, etc.
+
+![example code](https://upload.wikimedia.org/wikipedia/commons/a/a4/JavaScript_code.png)
