@@ -37,5 +37,9 @@ Netscape launched JavaScript 1.1 in Netscape Navigator 3. In the meantime, Micro
 --- | --- | --- |
 | Typing | Provides static typing | Dynamically typed
 | Tooling | Comes with IDEs and code editors | Limited build-in tooling
+| Syntax | Similar to JS, with additional features | Standart JS syntax
+| Compatibility | Backward compatible with JS | Cannot run tjs in js files
+| Debugging | Stronger typing can help identify errors | May require more debugging and testing
+| Learning curve | Can take time to learn additional features | Standard JS syntax is familiar
 
 
