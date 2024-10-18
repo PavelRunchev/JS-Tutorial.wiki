@@ -19,6 +19,8 @@ When JavaScript is used on a web page, it is executed in web browsers, serving a
 JavaScript can run on both web browsers and servers. A popular JavaScript server-side environment is [Node.js](https://www.javascripttutorial.net/nodejs-tutorial/). Unlike client-side JavaScript, server-side JavaScript executes on the server and allows you to access databases, file systems, etc.
 
 ![example code](https://upload.wikimedia.org/wikipedia/commons/a/a4/JavaScript_code.png)
+***
+
 
 ## JavaScript History
 In 1995, JavaScript was developed by [Brendan Eich](https://en.wikipedia.org/wiki/Brendan_Eich), a Netscape developer. Initially named Mocha, it was later renamed to LiveScript.
@@ -32,5 +34,5 @@ Netscape launched JavaScript 1.1 in Netscape Navigator 3. In the meantime, Micro
 
 [![JS tutorial for beginners Video](https://markdown-videos-api.jorgenkh.no/youtube/{PkZNo7MFNFg})](https://youtu.be/PkZNo7MFNFg?t=3)
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/video-id" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+`<iframe width="560" height="315" src="https://www.youtube.com/embed/video-id" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>`
 
