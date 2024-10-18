@@ -37,5 +37,6 @@ Netscape launched JavaScript 1.1 in Netscape Navigator 3. In the meantime, Micro
 
 
 [![alt text](https://img.youtube.com/vi/<PkZNo7MFNFg>/0.jpg)](https://youtu.be/PkZNo7MFNFg?t=3)
-***
+
+![JavaScript Tutorial](https://i.ytimg.com/vi/Ihy0QziLDf0/maxresdefault.jpg)
 
