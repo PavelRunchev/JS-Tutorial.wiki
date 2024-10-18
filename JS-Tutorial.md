@@ -32,11 +32,7 @@ Netscape launched JavaScript 1.1 in Netscape Navigator 3. In the meantime, Micro
   <source src="[video.mov](https://www.youtube.com/embed/PkZNo7MFNFg)" type="video/mp4">
 </video>
 
-[![JS tutorial for beginners Video](https://markdown-videos-api.jorgenkh.no/youtube/{PkZNo7MFNFg})](https://youtu.be/PkZNo7MFNFg?t=3)
 
-
-
-[![alt text](https://img.youtube.com/vi/<PkZNo7MFNFg>/0.jpg)](https://youtu.be/PkZNo7MFNFg?t=3)
 
 [![JavaScript Tutorial](https://i.ytimg.com/vi/Ihy0QziLDf0/maxresdefault.jpg)](https://youtu.be/PkZNo7MFNFg?t=3)
 
