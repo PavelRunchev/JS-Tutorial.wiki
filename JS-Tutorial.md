@@ -42,4 +42,6 @@ Netscape launched JavaScript 1.1 in Netscape Navigator 3. In the meantime, Micro
 | Debugging | Stronger typing can help identify errors | May require more debugging and testing
 | Learning curve | Can take time to learn additional features | Standard JS syntax is familiar
 
+[![Difference between TypeScript and JavaScript](https://www.tronic247.com/_app/immutable/assets/return-type-of-timeout-fns.DOqTCoja.jpg)](https://youtu.be/3mDny9XAgic?t=576)
+
 
